@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "@fontsource/orbitron";
+@import "@fontsource/space-grotesk";
+@import "@fontsource/inter";
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #050816;
+  color: #e0e0e0;
+  overflow-x: hidden;
+  font-family: 'Inter', sans-serif;
+}
+
+canvas {
+  touch-action: none;
+}
+
+/* Custom Utilities */
+@layer utilities {
+  .glass-holo {
+    @apply backdrop-blur-xl bg-gradient-to-br from-white/10 to-white/5 border border-white/10 rounded-2xl;
+    box-shadow: 0 0 15px rgba(145, 94, 255, 0.1);
+    /* Simulated noise or grain could be added here if we had an asset, keeping it clean for now */
+  }
+
+  .text-neon-cyan {
+    text-shadow: 0 0 10px rgba(0, 206, 168, 0.7), 0 0 20px rgba(0, 206, 168, 0.5);
+  }
+
+  .text-neon-violet {
+    text-shadow: 0 0 10px rgba(145, 94, 255, 0.7), 0 0 20px rgba(145, 94, 255, 0.5);
+  }
+
+  .border-gradient {
+    border: 1px solid transparent;
+    background: linear-gradient(#050816, #050816) padding-box,
+      linear-gradient(to right, #915eff, #00cea8) border-box;
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050816;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1a1a2e;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #915eff;
+}
